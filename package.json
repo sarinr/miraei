@@ -1,15 +1,15 @@
 {
-  "name": "miraei",
-  "version": "1.0.50",
+  "name": "miraie",
+  "version": "1.0.0",
+  "description": "Panasonic MirAIe AC Control - API and Web UI",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bun run --watch src/index.ts"
-  },
-  "dependencies": {
-    "elysia": "latest"
+    "dev": "concurrently \"bun run dev:api\" \"bun run dev:web\"",
+    "dev:api": "cd api && bun run src/index.ts",
+    "dev:web": "cd web && bun run dev",
+    "dev:app": "cd app && npx expo start",
+    "build:web": "cd web && bun run build"
   },
   "devDependencies": {
-    "bun-types": "latest"
-  },
-  "module": "src/index.js"
+    "concurrently": "^9.0.0"
+  }
 }

@@ -1,0 +1,21 @@
+services:
+  api:
+    build: ./api
+    container_name: miraei-api
+    restart: unless-stopped
+    ports:
+      - "9001:3000"
+    volumes:
+      - api-data:/app/data
+
+  web:
+    build: ./web
+    container_name: miraei-web
+    restart: unless-stopped
+    ports:
+      - "9000:80"
+    depends_on:
+      - api
+
+volumes:
+  api-data:

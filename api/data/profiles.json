@@ -1,0 +1,38 @@
+[
+  {
+    "id": "profile_1770829412208_o6kxj2",
+    "name": "Night",
+    "deviceId": "75cd34abfd06",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "powerOff": false,
+        "temperature": 27,
+        "mode": "cool",
+        "converti7": 40,
+        "fanSpeed": "auto",
+        "durationMinutes": 30
+      },
+      {
+        "stepNumber": 2,
+        "powerOff": true,
+        "temperature": 24,
+        "mode": "cool",
+        "converti7": 0,
+        "fanSpeed": "auto",
+        "durationMinutes": 30
+      },
+      {
+        "stepNumber": 3,
+        "powerOff": false,
+        "temperature": 28,
+        "mode": "cool",
+        "converti7": 40,
+        "fanSpeed": "auto",
+        "durationMinutes": 30
+      }
+    ],
+    "createdAt": "2026-02-11T17:03:32.208Z",
+    "updatedAt": "2026-02-11T17:03:32.208Z"
+  }
+]
